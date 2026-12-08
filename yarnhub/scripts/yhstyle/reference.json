@@ -1,0 +1,2519 @@
+{
+ "measured": "2026-12-05",
+ "note": "Yarnhub's published films, measured with scripts/measure/video_stats.py. Shot counts are good to about +-10 % (cut detector hand-checked).",
+ "pace": {
+  "land": {
+   "name": "land",
+   "note": "tanks, an island defence and a carrier raid (three 2026 films)",
+   "films": 3,
+   "shots": 780,
+   "asl": 4.14,
+   "median": 3.28,
+   "p10": 1.4,
+   "p90": 7.6,
+   "longest": 24.5,
+   "asl_range": [
+    3.97,
+    4.38
+   ],
+   "median_range": [
+    3.14,
+    3.5
+   ],
+   "mix": {
+    "under_1": 0.038,
+    "s1_2": 0.163,
+    "s2_4": 0.39,
+    "s4_8": 0.319,
+    "over_8": 0.09
+   },
+   "mix_range": {
+    "under_1": [
+     0.022,
+     0.06
+    ],
+    "s1_2": [
+     0.119,
+     0.187
+    ],
+    "s2_4": [
+     0.373,
+     0.407
+    ],
+    "s4_8": [
+     0.29,
+     0.363
+    ],
+    "over_8": [
+     0.089,
+     0.091
+    ]
+   },
+   "long_every_s": 46.1,
+   "long_runtime_share": 0.254,
+   "cuts_per_min": 14.4,
+   "minute_cuts": {
+    "min": 6,
+    "p10": 9,
+    "p50": 15,
+    "p90": 19,
+    "max": 23
+   }
+  },
+  "jets": {
+   "name": "jets",
+   "note": "subsonic jets in a dogfight (one 2026 film)",
+   "films": 1,
+   "shots": 355,
+   "asl": 2.77,
+   "median": 2.2,
+   "p10": 1.0,
+   "p90": 5.36,
+   "longest": 20.0,
+   "asl_range": [
+    2.77,
+    2.77
+   ],
+   "median_range": [
+    2.2,
+    2.2
+   ],
+   "mix": {
+    "under_1": 0.093,
+    "s1_2": 0.341,
+    "s2_4": 0.383,
+    "s4_8": 0.169,
+    "over_8": 0.014
+   },
+   "mix_range": {
+    "under_1": [
+     0.093,
+     0.093
+    ],
+    "s1_2": [
+     0.341,
+     0.341
+    ],
+    "s2_4": [
+     0.383,
+     0.383
+    ],
+    "s4_8": [
+     0.169,
+     0.169
+    ],
+    "over_8": [
+     0.014,
+     0.014
+    ]
+   },
+   "long_every_s": 196.6,
+   "long_runtime_share": 0.068,
+   "cuts_per_min": 21.6,
+   "minute_cuts": {
+    "min": 13,
+    "p10": 17,
+    "p50": 22,
+    "p90": 30,
+    "max": 33
+   }
+  },
+  "ships": {
+   "name": "ships",
+   "note": "capital ships at night (one 2025 film)",
+   "films": 1,
+   "shots": 130,
+   "asl": 5.21,
+   "median": 4.02,
+   "p10": 1.8,
+   "p90": 10.08,
+   "longest": 22.5,
+   "asl_range": [
+    5.21,
+    5.21
+   ],
+   "median_range": [
+    4.02,
+    4.02
+   ],
+   "mix": {
+    "under_1": 0.023,
+    "s1_2": 0.1,
+    "s2_4": 0.369,
+    "s4_8": 0.338,
+    "over_8": 0.169
+   },
+   "mix_range": {
+    "under_1": [
+     0.023,
+     0.023
+    ],
+    "s1_2": [
+     0.1,
+     0.1
+    ],
+    "s2_4": [
+     0.369,
+     0.369
+    ],
+    "s4_8": [
+     0.338,
+     0.338
+    ],
+    "over_8": [
+     0.169,
+     0.169
+    ]
+   },
+   "long_every_s": 32.2,
+   "long_runtime_share": 0.389,
+   "cuts_per_min": 11.4,
+   "minute_cuts": {
+    "min": 5,
+    "p10": 8,
+    "p50": 12,
+    "p90": 15,
+    "max": 16
+   }
+  },
+  "pooled": {
+   "name": "pooled",
+   "note": "the five current films together",
+   "films": 5,
+   "shots": 1265,
+   "asl": 3.86,
+   "median": 2.96,
+   "p10": 1.28,
+   "p90": 7.2,
+   "longest": 24.5,
+   "asl_range": [
+    2.77,
+    5.21
+   ],
+   "median_range": [
+    2.2,
+    4.02
+   ],
+   "mix": {
+    "under_1": 0.052,
+    "s1_2": 0.206,
+    "s2_4": 0.386,
+    "s4_8": 0.279,
+    "over_8": 0.077
+   },
+   "mix_range": {
+    "under_1": [
+     0.022,
+     0.093
+    ],
+    "s1_2": [
+     0.1,
+     0.341
+    ],
+    "s2_4": [
+     0.369,
+     0.407
+    ],
+    "s4_8": [
+     0.169,
+     0.363
+    ],
+    "over_8": [
+     0.014,
+     0.169
+    ]
+   },
+   "long_every_s": 50.9,
+   "long_runtime_share": 0.236,
+   "cuts_per_min": 15.5,
+   "minute_cuts": {
+    "min": 5,
+    "p10": 9,
+    "p50": 15,
+    "p90": 22,
+    "max": 33
+   }
+  },
+  "trailer": {
+   "name": "trailer",
+   "note": "five 2026 trailers, 39-55 s",
+   "films": 5,
+   "shots": 152,
+   "asl": 1.57,
+   "median": 1.28,
+   "p10": 0.72,
+   "p90": 2.92,
+   "longest": 12.3,
+   "asl_range": [
+    1.26,
+    2.31
+   ],
+   "median_range": [
+    1.0,
+    1.66
+   ],
+   "mix": {
+    "under_1": 0.349,
+    "s1_2": 0.441,
+    "s2_4": 0.184,
+    "s4_8": 0.02,
+    "over_8": 0.007
+   },
+   "mix_range": {
+    "under_1": [
+     0.182,
+     0.5
+    ],
+    "s1_2": [
+     0.306,
+     0.559
+    ],
+    "s2_4": [
+     0.161,
+     0.235
+    ],
+    "s4_8": [
+     0.0,
+     0.045
+    ],
+    "over_8": [
+     0.0,
+     0.045
+    ]
+   },
+   "long_every_s": 238.5,
+   "long_runtime_share": 0.052,
+   "cuts_per_min": 37.0,
+   "minute_cuts": null
+  },
+  "short": {
+   "name": "short",
+   "note": "three 2022-23 Shorts, 47-59 s",
+   "films": 3,
+   "shots": 55,
+   "asl": 3.0,
+   "median": 2.0,
+   "p10": 0.84,
+   "p90": 4.44,
+   "longest": 17.9,
+   "asl_range": [
+    2.19,
+    4.66
+   ],
+   "median_range": [
+    1.96,
+    3.48
+   ],
+   "mix": {
+    "under_1": 0.109,
+    "s1_2": 0.345,
+    "s2_4": 0.364,
+    "s4_8": 0.109,
+    "over_8": 0.073
+   },
+   "mix_range": {
+    "under_1": [
+     0.0,
+     0.2
+    ],
+    "s1_2": [
+     0.1,
+     0.444
+    ],
+    "s2_4": [
+     0.3,
+     0.444
+    ],
+    "s4_8": [
+     0.0,
+     0.2
+    ],
+    "over_8": [
+     0.0,
+     0.2
+    ]
+   },
+   "long_every_s": 41.2,
+   "long_runtime_share": 0.319,
+   "cuts_per_min": 18.9,
+   "minute_cuts": null
+  }
+ },
+ "bands": {
+  "luma_p05": [
+   1.3,
+   6.5
+  ],
+  "luma_p50": [
+   16.7,
+   35.1
+  ],
+  "luma_p95": [
+   48.3,
+   79.8
+  ],
+  "sat_mean": [
+   0.31,
+   0.65
+  ],
+  "top_family_share": [
+   0.56,
+   0.9
+  ],
+  "shadow_a": [
+   -0.4,
+   2.2
+  ],
+  "shadow_b": [
+   -4.3,
+   -0.6
+  ],
+  "still_share": [
+   0.27,
+   0.45
+  ],
+  "fast_share": [
+   0.12,
+   0.26
+  ],
+  "slow_drift_median": [
+   2.16,
+   2.31
+  ],
+  "slow_drift_speed": {
+   "p25": 1.53,
+   "p50": 2.23,
+   "p75": 3.5
+  },
+  "lufs": [
+   -11.6,
+   -9.8
+  ],
+  "lra": [
+   3.4,
+   5.5
+  ],
+  "true_peak": [
+   0.0,
+   0.9
+  ],
+  "trailer_luma_p05": [
+   0.0,
+   4.3
+  ],
+  "trailer_luma_p50": [
+   15.7,
+   34.3
+  ],
+  "trailer_luma_p95": [
+   58.8,
+   84.7
+  ],
+  "trailer_sat_mean": [
+   0.23,
+   0.36
+  ],
+  "trailer_top_family_share": [
+   0.54,
+   0.91
+  ],
+  "trailer_lufs": [
+   -12.5,
+   -10.3
+  ],
+  "trailer_lra": [
+   1.9,
+   3.5
+  ],
+  "trailer_length": [
+   39.1,
+   55.4
+  ],
+  "short_length": [
+   46.6,
+   59.2
+  ],
+  "film_length": [
+   677.0,
+   1183.6
+  ]
+ },
+ "fixed": {
+  "fps": 25,
+  "aspect": "16:9, full frame, no bars",
+  "short_frame": "9:16 (the sampled Shorts are 720x1280)",
+  "narration": {
+   "wpm_speaking": [
+    180,
+    201
+   ],
+   "wpm_runtime": [
+    148,
+    170
+   ],
+   "runtime_share": [
+    0.79,
+    0.85
+   ],
+   "first_word_s": [
+    0.04,
+    0.96
+   ],
+   "sentence_words": [
+    13,
+    14
+   ],
+   "lines_per_film": [
+    15,
+    32
+   ],
+   "how": "caption files of four 2026 films; the first word from speech detection on all five"
+  },
+  "camera": {
+   "moving_share": 0.67,
+   "big_move_share": 0.1,
+   "drift_pct_width_per_s": [
+    1.1,
+    2.3
+   ],
+   "how": "a hand check of 32 shots in two films (first, middle and last frame compared), and the deshake measure's slow-drift shots"
+  },
+  "graphics": {
+   "slug_cap_height": 0.025,
+   "name_cap_height": 0.03,
+   "detail_cap_height": 0.017,
+   "caption_cap_height": 0.026,
+   "portrait_width": 0.22,
+   "caption_y": [
+    0.6,
+    0.75
+   ],
+   "epilogue_photo_width": 0.5,
+   "how": "1080p frames; sizes as a share of the frame height (widths of the frame width)"
+  },
+  "sound": {
+   "no_silence": "no stretch of 0.5 s under -40 dB in any of the five current films",
+   "side_vs_mid_db": -15,
+   "band_levels_db": {
+    "20-60": -28.7,
+    "60-250": -16.3,
+    "250-2000": -19.6,
+    "2000-6000": -28.5,
+    "6000-16000": -31.7
+   }
+  },
+  "structure": {
+   "chapters": [
+    7,
+    11
+   ],
+   "chapter_minutes": [
+    1.5,
+    2.0
+   ],
+   "trailer_days_before": [
+    4,
+    6
+   ]
+  }
+ },
+ "films": [
+  {
+   "fps": 25.0,
+   "width": 854,
+   "height": 480,
+   "duration": 999.4,
+   "edit": {
+    "shots": 252,
+    "asl": 3.965873015873016,
+    "median": 3.22,
+    "p10": 1.28,
+    "p90": 7.32,
+    "longest": 20.32,
+    "cuts_per_min": 15.069041424854912,
+    "mix": {
+     "under_1": 0.05952380952380952,
+     "s1_2": 0.1865079365079365,
+     "s2_4": 0.373015873015873,
+     "s4_8": 0.2896825396825397,
+     "over_8": 0.09126984126984126
+    },
+    "long_takes": 23,
+    "long_every_s": 43.452173913043474,
+    "long_runtime_share": 0.2538723233940364
+   },
+   "by_minute": [
+    17,
+    16,
+    17,
+    12,
+    11,
+    18,
+    14,
+    15,
+    14,
+    15,
+    23,
+    11,
+    17,
+    15,
+    18,
+    14
+   ],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.1,
+     "p05": 1.9,
+     "p25": 12.4,
+     "p50": 25.9,
+     "p75": 42.6,
+     "p95": 78.8,
+     "p99": 89.4
+    },
+    "sat_mean": 0.371,
+    "hue_share": {
+     "red": 0.138,
+     "orange": 0.638,
+     "yellow": 0.124,
+     "lime": 0.008,
+     "green": 0.002,
+     "spring": 0.005,
+     "cyan": 0.057,
+     "azure": 0.026,
+     "blue": 0.0,
+     "violet": 0.0,
+     "magenta": 0.0,
+     "rose": 0.001
+    },
+    "tint_shadows_Lab": [
+     1.3,
+     -0.4,
+     -0.8
+    ],
+    "tint_mids_Lab": [
+     28.3,
+     -1.1,
+     11.7
+    ],
+    "tint_highlights_Lab": [
+     81.2,
+     -2.3,
+     5.0
+    ]
+   },
+   "hue_families": [
+    [
+     "warm (red-orange-yellow)",
+     0.901
+    ],
+    [
+     "cool (cyan-azure-blue)",
+     0.083
+    ],
+    [
+     "green",
+     0.015
+    ],
+    [
+     "violet-magenta",
+     0.0
+    ]
+   ],
+   "motion": {
+    "share": {
+     "erratic/shake": 0.107,
+     "slow drift": 0.29,
+     "medium move": 0.107,
+     "static/locked": 0.452,
+     "too short": 0.032,
+     "fast move": 0.012
+    },
+    "still": 0.452,
+    "slow_drift_median": 2.19
+   },
+   "sound": {
+    "lufs": -10.4,
+    "lra": 3.4,
+    "true_peak": 0.4
+   },
+   "id": "ZCMIlZ2-eIU",
+   "kind": "full",
+   "year": 2026,
+   "title": "Tigers and IS-2s (tanks, summer)",
+   "theatre": "land",
+   "pace": "land",
+   "current": true
+  },
+  {
+   "fps": 25.0,
+   "width": 854,
+   "height": 480,
+   "duration": 1046.1,
+   "edit": {
+    "shots": 258,
+    "asl": 4.054728682170542,
+    "median": 3.14,
+    "p10": 1.36,
+    "p90": 7.6,
+    "longest": 24.52,
+    "cuts_per_min": 14.74018277061905,
+    "mix": {
+     "under_1": 0.03488372093023256,
+     "s1_2": 0.18604651162790697,
+     "s2_4": 0.3875968992248062,
+     "s4_8": 0.3023255813953488,
+     "over_8": 0.08914728682170543
+    },
+    "long_takes": 23,
+    "long_every_s": 45.48347826086956,
+    "long_runtime_share": 0.2505639888349329
+   },
+   "by_minute": [
+    9,
+    18,
+    13,
+    12,
+    16,
+    18,
+    19,
+    16,
+    9,
+    19,
+    21,
+    18,
+    12,
+    13,
+    13,
+    22,
+    8
+   ],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.1,
+     "p05": 3.1,
+     "p25": 14.1,
+     "p50": 28.9,
+     "p75": 47.6,
+     "p95": 68.1,
+     "p99": 77.3
+    },
+    "sat_mean": 0.383,
+    "hue_share": {
+     "red": 0.26,
+     "orange": 0.294,
+     "yellow": 0.011,
+     "lime": 0.001,
+     "green": 0.001,
+     "spring": 0.008,
+     "cyan": 0.383,
+     "azure": 0.037,
+     "blue": 0.001,
+     "violet": 0.0,
+     "magenta": 0.001,
+     "rose": 0.003
+    },
+    "tint_shadows_Lab": [
+     2.1,
+     -0.1,
+     -1.6
+    ],
+    "tint_mids_Lab": [
+     31.6,
+     1.0,
+     1.9
+    ],
+    "tint_highlights_Lab": [
+     72.2,
+     0.9,
+     9.5
+    ]
+   },
+   "hue_families": [
+    [
+     "warm (red-orange-yellow)",
+     0.568
+    ],
+    [
+     "cool (cyan-azure-blue)",
+     0.421
+    ],
+    [
+     "green",
+     0.01
+    ],
+    [
+     "violet-magenta",
+     0.001
+    ]
+   ],
+   "motion": {
+    "share": {
+     "slow drift": 0.267,
+     "static/locked": 0.399,
+     "medium move": 0.178,
+     "erratic/shake": 0.12,
+     "fast move": 0.031,
+     "too short": 0.004
+    },
+    "still": 0.399,
+    "slow_drift_median": 2.17
+   },
+   "sound": {
+    "lufs": -10.5,
+    "lra": 4.1,
+    "true_peak": 0.6
+   },
+   "id": "r1cE1Qsl5qc",
+   "kind": "full",
+   "year": 2026,
+   "title": "Wake Island (island defence)",
+   "theatre": "island",
+   "pace": "land",
+   "current": true
+  },
+  {
+   "fps": 25.0,
+   "width": 854,
+   "height": 480,
+   "duration": 1183.6,
+   "edit": {
+    "shots": 270,
+    "asl": 4.383703703703703,
+    "median": 3.5,
+    "p10": 1.8,
+    "p90": 7.72,
+    "longest": 22.4,
+    "cuts_per_min": 13.636363636363637,
+    "mix": {
+     "under_1": 0.022222222222222223,
+     "s1_2": 0.11851851851851852,
+     "s2_4": 0.4074074074074074,
+     "s4_8": 0.362962962962963,
+     "over_8": 0.08888888888888889
+    },
+    "long_takes": 24,
+    "long_every_s": 49.31666666666666,
+    "long_runtime_share": 0.25765461304494763
+   },
+   "by_minute": [
+    13,
+    20,
+    17,
+    11,
+    15,
+    17,
+    17,
+    14,
+    16,
+    20,
+    16,
+    15,
+    13,
+    12,
+    12,
+    7,
+    14,
+    8,
+    6
+   ],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.8,
+     "p05": 6.5,
+     "p25": 19.5,
+     "p50": 35.1,
+     "p75": 54.9,
+     "p95": 79.8,
+     "p99": 91.3
+    },
+    "sat_mean": 0.334,
+    "hue_share": {
+     "red": 0.126,
+     "orange": 0.077,
+     "yellow": 0.007,
+     "lime": 0.004,
+     "green": 0.002,
+     "spring": 0.004,
+     "cyan": 0.322,
+     "azure": 0.416,
+     "blue": 0.007,
+     "violet": 0.003,
+     "magenta": 0.004,
+     "rose": 0.027
+    },
+    "tint_shadows_Lab": [
+     5.3,
+     2.2,
+     -4.3
+    ],
+    "tint_mids_Lab": [
+     38.8,
+     2.1,
+     -8.2
+    ],
+    "tint_highlights_Lab": [
+     83.0,
+     -0.1,
+     -2.0
+    ]
+   },
+   "hue_families": [
+    [
+     "cool (cyan-azure-blue)",
+     0.745
+    ],
+    [
+     "warm (red-orange-yellow)",
+     0.237
+    ],
+    [
+     "green",
+     0.01
+    ],
+    [
+     "violet-magenta",
+     0.007
+    ]
+   ],
+   "motion": {
+    "share": {
+     "medium move": 0.196,
+     "static/locked": 0.274,
+     "erratic/shake": 0.219,
+     "slow drift": 0.263,
+     "fast move": 0.044,
+     "too short": 0.004
+    },
+    "still": 0.274,
+    "slow_drift_median": 2.31
+   },
+   "sound": {
+    "lufs": -11.6,
+    "lra": 3.9,
+    "true_peak": 0.0
+   },
+   "id": "2ZKANCH80-M",
+   "kind": "full",
+   "year": 2026,
+   "title": "Tokyo raid (carrier and bombers)",
+   "theatre": "carrier",
+   "pace": "land",
+   "current": true
+  },
+  {
+   "fps": 25.0,
+   "width": 854,
+   "height": 480,
+   "duration": 982.9,
+   "edit": {
+    "shots": 355,
+    "asl": 2.768676056338028,
+    "median": 2.2,
+    "p10": 1.0,
+    "p90": 5.36,
+    "longest": 20.0,
+    "cuts_per_min": 21.609962559010256,
+    "mix": {
+     "under_1": 0.09295774647887324,
+     "s1_2": 0.3408450704225352,
+     "s2_4": 0.38309859154929576,
+     "s4_8": 0.16901408450704225,
+     "over_8": 0.014084507042253521
+    },
+    "long_takes": 5,
+    "long_every_s": 196.576,
+    "long_runtime_share": 0.06841119973954093
+   },
+   "by_minute": [
+    23,
+    24,
+    19,
+    28,
+    22,
+    23,
+    33,
+    19,
+    19,
+    22,
+    20,
+    21,
+    13,
+    19,
+    17,
+    30
+   ],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.4,
+     "p05": 2.0,
+     "p25": 12.7,
+     "p50": 22.3,
+     "p75": 35.1,
+     "p95": 61.8,
+     "p99": 79.2
+    },
+    "sat_mean": 0.31,
+    "hue_share": {
+     "red": 0.188,
+     "orange": 0.163,
+     "yellow": 0.009,
+     "lime": 0.011,
+     "green": 0.015,
+     "spring": 0.016,
+     "cyan": 0.425,
+     "azure": 0.124,
+     "blue": 0.015,
+     "violet": 0.004,
+     "magenta": 0.004,
+     "rose": 0.026
+    },
+    "tint_shadows_Lab": [
+     1.6,
+     0.1,
+     -0.6
+    ],
+    "tint_mids_Lab": [
+     24.1,
+     -1.2,
+     -1.9
+    ],
+    "tint_highlights_Lab": [
+     67.3,
+     -1.7,
+     4.5
+    ]
+   },
+   "hue_families": [
+    [
+     "cool (cyan-azure-blue)",
+     0.564
+    ],
+    [
+     "warm (red-orange-yellow)",
+     0.386
+    ],
+    [
+     "green",
+     0.042
+    ],
+    [
+     "violet-magenta",
+     0.008
+    ]
+   ],
+   "motion": {
+    "share": {
+     "medium move": 0.186,
+     "erratic/shake": 0.149,
+     "slow drift": 0.259,
+     "too short": 0.025,
+     "static/locked": 0.313,
+     "fast move": 0.068
+    },
+    "still": 0.313,
+    "slow_drift_median": 2.3
+   },
+   "sound": {
+    "lufs": -10.2,
+    "lra": 3.4,
+    "true_peak": 0.2
+   },
+   "id": "60PK9NYZ1JE",
+   "kind": "full",
+   "year": 2026,
+   "title": "Harriers and Skyhawks (jets)",
+   "theatre": "air",
+   "pace": "jets",
+   "current": true
+  },
+  {
+   "fps": 25.0,
+   "width": 854,
+   "height": 480,
+   "duration": 677.0,
+   "edit": {
+    "shots": 130,
+    "asl": 5.2073846153846155,
+    "median": 4.02,
+    "p10": 1.8,
+    "p90": 10.08,
+    "longest": 22.48,
+    "cuts_per_min": 11.433467265421886,
+    "mix": {
+     "under_1": 0.023076923076923078,
+     "s1_2": 0.1,
+     "s2_4": 0.36923076923076925,
+     "s4_8": 0.3384615384615385,
+     "over_8": 0.16923076923076924
+    },
+    "long_takes": 21,
+    "long_every_s": 32.23619047619048,
+    "long_runtime_share": 0.3890924131411013
+   },
+   "by_minute": [
+    12,
+    12,
+    14,
+    13,
+    11,
+    15,
+    16,
+    8,
+    15,
+    8,
+    5
+   ],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.0,
+     "p05": 1.3,
+     "p25": 9.0,
+     "p50": 16.7,
+     "p75": 25.8,
+     "p95": 48.3,
+     "p99": 74.1
+    },
+    "sat_mean": 0.645,
+    "hue_share": {
+     "red": 0.087,
+     "orange": 0.064,
+     "yellow": 0.001,
+     "lime": 0.0,
+     "green": 0.0,
+     "spring": 0.002,
+     "cyan": 0.766,
+     "azure": 0.029,
+     "blue": 0.001,
+     "violet": 0.0,
+     "magenta": 0.001,
+     "rose": 0.049
+    },
+    "tint_shadows_Lab": [
+     1.0,
+     0.4,
+     -1.2
+    ],
+    "tint_mids_Lab": [
+     18.7,
+     -2.2,
+     -8.8
+    ],
+    "tint_highlights_Lab": [
+     57.3,
+     -1.7,
+     0.3
+    ]
+   },
+   "hue_families": [
+    [
+     "cool (cyan-azure-blue)",
+     0.796
+    ],
+    [
+     "warm (red-orange-yellow)",
+     0.201
+    ],
+    [
+     "green",
+     0.002
+    ],
+    [
+     "violet-magenta",
+     0.001
+    ]
+   ],
+   "motion": {
+    "share": {
+     "slow drift": 0.254,
+     "static/locked": 0.415,
+     "erratic/shake": 0.162,
+     "medium move": 0.131,
+     "too short": 0.015,
+     "fast move": 0.023
+    },
+    "still": 0.415,
+    "slow_drift_median": 2.16
+   },
+   "sound": {
+    "lufs": -9.8,
+    "lra": 5.5,
+    "true_peak": 0.9
+   },
+   "id": "d7KRJ1YUKFs",
+   "kind": "full",
+   "year": 2025,
+   "title": "Scharnhorst (battleships, arctic night)",
+   "theatre": "sea-night",
+   "pace": "ships",
+   "current": true
+  },
+  {
+   "fps": 25.0,
+   "width": 854,
+   "height": 480,
+   "duration": 725.4,
+   "edit": {
+    "shots": 230,
+    "asl": 3.1540869565217395,
+    "median": 2.6,
+    "p10": 0.96,
+    "p90": 6.04,
+    "longest": 25.8,
+    "cuts_per_min": 18.94022937803264,
+    "mix": {
+     "under_1": 0.11304347826086956,
+     "s1_2": 0.26956521739130435,
+     "s2_4": 0.3739130434782609,
+     "s4_8": 0.20869565217391303,
+     "over_8": 0.034782608695652174
+    },
+    "long_takes": 8,
+    "long_every_s": 90.68,
+    "long_runtime_share": 0.1321129245699162
+   },
+   "by_minute": [
+    18,
+    23,
+    18,
+    36,
+    23,
+    16,
+    14,
+    22,
+    17,
+    18,
+    15,
+    9
+   ],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.0,
+     "p05": 0.6,
+     "p25": 5.9,
+     "p50": 11.9,
+     "p75": 21.4,
+     "p95": 47.3,
+     "p99": 68.8
+    },
+    "sat_mean": 0.449,
+    "hue_share": {
+     "red": 0.234,
+     "orange": 0.074,
+     "yellow": 0.021,
+     "lime": 0.009,
+     "green": 0.107,
+     "spring": 0.006,
+     "cyan": 0.14,
+     "azure": 0.357,
+     "blue": 0.009,
+     "violet": 0.001,
+     "magenta": 0.003,
+     "rose": 0.04
+    },
+    "tint_shadows_Lab": [
+     0.5,
+     0.2,
+     -0.3
+    ],
+    "tint_mids_Lab": [
+     12.1,
+     -0.4,
+     -1.2
+    ],
+    "tint_highlights_Lab": [
+     54.6,
+     2.5,
+     3.4
+    ]
+   },
+   "hue_families": [
+    [
+     "cool (cyan-azure-blue)",
+     0.506
+    ],
+    [
+     "warm (red-orange-yellow)",
+     0.369
+    ],
+    [
+     "green",
+     0.122
+    ],
+    [
+     "violet-magenta",
+     0.004
+    ]
+   ],
+   "motion": {
+    "share": {
+     "static/locked": 0.361,
+     "medium move": 0.165,
+     "erratic/shake": 0.183,
+     "slow drift": 0.174,
+     "fast move": 0.074,
+     "too short": 0.043
+    },
+    "still": 0.361,
+    "slow_drift_median": 2.56
+   },
+   "sound": {
+    "lufs": -11.3,
+    "lra": 7.9,
+    "true_peak": -0.1
+   },
+   "id": "Zd88lzCWjpA",
+   "kind": "full",
+   "year": 2024,
+   "title": "Nighthawk (stealth jet, night)",
+   "theatre": "air-night",
+   "pace": "jets",
+   "current": false
+  },
+  {
+   "fps": 25.0,
+   "width": 854,
+   "height": 480,
+   "duration": 596.0,
+   "edit": {
+    "shots": 106,
+    "asl": 5.622641509433962,
+    "median": 3.52,
+    "p10": 1.12,
+    "p90": 12.12,
+    "longest": 38.52,
+    "cuts_per_min": 10.570469798657719,
+    "mix": {
+     "under_1": 0.0660377358490566,
+     "s1_2": 0.16981132075471697,
+     "s2_4": 0.3113207547169811,
+     "s4_8": 0.2169811320754717,
+     "over_8": 0.2358490566037736
+    },
+    "long_takes": 25,
+    "long_every_s": 23.84,
+    "long_runtime_share": 0.5794630872483222
+   },
+   "by_minute": [
+    14,
+    8,
+    12,
+    11,
+    11,
+    10,
+    9,
+    11,
+    15
+   ],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.0,
+     "p05": 0.3,
+     "p25": 14.7,
+     "p50": 27.2,
+     "p75": 43.1,
+     "p95": 74.5,
+     "p99": 90.1
+    },
+    "sat_mean": 0.377,
+    "hue_share": {
+     "red": 0.226,
+     "orange": 0.735,
+     "yellow": 0.007,
+     "lime": 0.001,
+     "green": 0.0,
+     "spring": 0.001,
+     "cyan": 0.018,
+     "azure": 0.01,
+     "blue": 0.0,
+     "violet": 0.0,
+     "magenta": 0.0,
+     "rose": 0.002
+    },
+    "tint_shadows_Lab": [
+     1.3,
+     0.6,
+     0.6
+    ],
+    "tint_mids_Lab": [
+     30.0,
+     3.5,
+     15.7
+    ],
+    "tint_highlights_Lab": [
+     78.7,
+     0.8,
+     11.9
+    ]
+   },
+   "hue_families": [
+    [
+     "warm (red-orange-yellow)",
+     0.97
+    ],
+    [
+     "cool (cyan-azure-blue)",
+     0.028
+    ],
+    [
+     "green",
+     0.002
+    ],
+    [
+     "violet-magenta",
+     0.0
+    ]
+   ],
+   "motion": {
+    "share": {
+     "medium move": 0.17,
+     "erratic/shake": 0.208,
+     "static/locked": 0.302,
+     "slow drift": 0.255,
+     "fast move": 0.066
+    },
+    "still": 0.302,
+    "slow_drift_median": 1.52
+   },
+   "sound": {
+    "lufs": -11.2,
+    "lra": 6.5,
+    "true_peak": 0.0
+   },
+   "id": "tPO4eHQCT-A",
+   "kind": "full",
+   "year": 2023,
+   "title": "Cockroaches and Panzers (tanks, autumn)",
+   "theatre": "land",
+   "pace": "land",
+   "current": false
+  },
+  {
+   "fps": 25.0,
+   "width": 854,
+   "height": 480,
+   "duration": 742.7,
+   "edit": {
+    "shots": 114,
+    "asl": 6.515087719298246,
+    "median": 5.0,
+    "p10": 2.0,
+    "p90": 13.28,
+    "longest": 31.28,
+    "cuts_per_min": 9.128608358466177,
+    "mix": {
+     "under_1": 0.017543859649122806,
+     "s1_2": 0.07894736842105263,
+     "s2_4": 0.2543859649122807,
+     "s4_8": 0.40350877192982454,
+     "over_8": 0.24561403508771928
+    },
+    "long_takes": 26,
+    "long_every_s": 28.566153846153846,
+    "long_runtime_share": 0.5102865144334339
+   },
+   "by_minute": [
+    5,
+    9,
+    14,
+    11,
+    9,
+    10,
+    5,
+    15,
+    7,
+    7,
+    11,
+    10
+   ],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.8,
+     "p05": 4.9,
+     "p25": 17.6,
+     "p50": 33.3,
+     "p75": 49.3,
+     "p95": 73.3,
+     "p99": 84.3
+    },
+    "sat_mean": 0.253,
+    "hue_share": {
+     "red": 0.2,
+     "orange": 0.105,
+     "yellow": 0.003,
+     "lime": 0.003,
+     "green": 0.003,
+     "spring": 0.003,
+     "cyan": 0.162,
+     "azure": 0.477,
+     "blue": 0.022,
+     "violet": 0.004,
+     "magenta": 0.003,
+     "rose": 0.015
+    },
+    "tint_shadows_Lab": [
+     3.6,
+     0.7,
+     -0.9
+    ],
+    "tint_mids_Lab": [
+     36.4,
+     1.5,
+     -5.5
+    ],
+    "tint_highlights_Lab": [
+     77.1,
+     -0.0,
+     -3.7
+    ]
+   },
+   "hue_families": [
+    [
+     "cool (cyan-azure-blue)",
+     0.661
+    ],
+    [
+     "warm (red-orange-yellow)",
+     0.323
+    ],
+    [
+     "green",
+     0.009
+    ],
+    [
+     "violet-magenta",
+     0.007
+    ]
+   ],
+   "motion": {
+    "share": {
+     "static/locked": 0.219,
+     "erratic/shake": 0.263,
+     "medium move": 0.211,
+     "slow drift": 0.228,
+     "fast move": 0.07,
+     "too short": 0.009
+    },
+    "still": 0.219,
+    "slow_drift_median": 3.11
+   },
+   "sound": {
+    "lufs": -13.5,
+    "lra": 3.0,
+    "true_peak": -0.8
+   },
+   "id": "dLR3UOdTJLU",
+   "kind": "full",
+   "year": 2022,
+   "title": "Yamato (naval and air)",
+   "theatre": "sea",
+   "pace": "ships",
+   "current": false
+  },
+  {
+   "fps": 25.0,
+   "width": 854,
+   "height": 480,
+   "duration": 384.2,
+   "edit": {
+    "shots": 153,
+    "asl": 2.5108496732026144,
+    "median": 2.04,
+    "p10": 0.76,
+    "p90": 5.0,
+    "longest": 12.8,
+    "cuts_per_min": 23.740108288213243,
+    "mix": {
+     "under_1": 0.12418300653594772,
+     "s1_2": 0.35947712418300654,
+     "s2_4": 0.3660130718954248,
+     "s4_8": 0.13071895424836602,
+     "over_8": 0.0196078431372549
+    },
+    "long_takes": 3,
+    "long_every_s": 128.05333333333334,
+    "long_runtime_share": 0.08819241982507289
+   },
+   "by_minute": [
+    17,
+    20,
+    24,
+    23,
+    39,
+    22
+   ],
+   "palette": {
+    "luma_pct": {
+     "p01": 1.9,
+     "p05": 9.8,
+     "p25": 32.1,
+     "p50": 46.3,
+     "p75": 65.5,
+     "p95": 85.7,
+     "p99": 92.4
+    },
+    "sat_mean": 0.268,
+    "hue_share": {
+     "red": 0.18,
+     "orange": 0.104,
+     "yellow": 0.169,
+     "lime": 0.042,
+     "green": 0.03,
+     "spring": 0.037,
+     "cyan": 0.346,
+     "azure": 0.077,
+     "blue": 0.0,
+     "violet": 0.0,
+     "magenta": 0.001,
+     "rose": 0.013
+    },
+    "tint_shadows_Lab": [
+     9.3,
+     0.3,
+     -0.9
+    ],
+    "tint_mids_Lab": [
+     50.0,
+     -4.2,
+     7.0
+    ],
+    "tint_highlights_Lab": [
+     88.2,
+     -2.9,
+     -2.2
+    ]
+   },
+   "hue_families": [
+    [
+     "warm (red-orange-yellow)",
+     0.466
+    ],
+    [
+     "cool (cyan-azure-blue)",
+     0.423
+    ],
+    [
+     "green",
+     0.109
+    ],
+    [
+     "violet-magenta",
+     0.001
+    ]
+   ],
+   "motion": {
+    "share": {
+     "slow drift": 0.268,
+     "fast move": 0.065,
+     "medium move": 0.235,
+     "static/locked": 0.288,
+     "erratic/shake": 0.065,
+     "too short": 0.078
+    },
+    "still": 0.288,
+    "slow_drift_median": 2.58
+   },
+   "sound": {
+    "lufs": -19.7,
+    "lra": 2.5,
+    "true_peak": -6.7
+   },
+   "id": "UELuC69pszE",
+   "kind": "full",
+   "year": 2021,
+   "title": "1 tank against 22 (early 3D)",
+   "theatre": "land",
+   "pace": "land",
+   "current": false
+  },
+  {
+   "fps": 25.0,
+   "width": 854,
+   "height": 480,
+   "duration": 356.8,
+   "edit": {
+    "shots": 110,
+    "asl": 3.243272727272727,
+    "median": 2.86,
+    "p10": 1.52,
+    "p90": 5.6,
+    "longest": 9.52,
+    "cuts_per_min": 18.331651530440634,
+    "mix": {
+     "under_1": 0.0,
+     "s1_2": 0.2545454545454545,
+     "s2_4": 0.4909090909090909,
+     "s4_8": 0.23636363636363636,
+     "over_8": 0.01818181818181818
+    },
+    "long_takes": 2,
+    "long_every_s": 178.38,
+    "long_runtime_share": 0.05292073102365736
+   },
+   "by_minute": [
+    20,
+    19,
+    18,
+    14,
+    23
+   ],
+   "palette": {
+    "luma_pct": {
+     "p01": 14.8,
+     "p05": 19.6,
+     "p25": 36.0,
+     "p50": 64.8,
+     "p75": 81.5,
+     "p95": 92.7,
+     "p99": 96.1
+    },
+    "sat_mean": 0.16,
+    "hue_share": {
+     "red": 0.261,
+     "orange": 0.387,
+     "yellow": 0.052,
+     "lime": 0.015,
+     "green": 0.0,
+     "spring": 0.0,
+     "cyan": 0.031,
+     "azure": 0.237,
+     "blue": 0.0,
+     "violet": 0.0,
+     "magenta": 0.0,
+     "rose": 0.017
+    },
+    "tint_shadows_Lab": [
+     20.5,
+     3.0,
+     4.6
+    ],
+    "tint_mids_Lab": [
+     67.3,
+     -1.6,
+     -0.3
+    ],
+    "tint_highlights_Lab": [
+     92.6,
+     -1.2,
+     -0.1
+    ]
+   },
+   "hue_families": [
+    [
+     "warm (red-orange-yellow)",
+     0.717
+    ],
+    [
+     "cool (cyan-azure-blue)",
+     0.268
+    ],
+    [
+     "green",
+     0.015
+    ],
+    [
+     "violet-magenta",
+     0.0
+    ]
+   ],
+   "motion": {
+    "share": {
+     "medium move": 0.264,
+     "fast move": 0.236,
+     "slow drift": 0.227,
+     "static/locked": 0.127,
+     "erratic/shake": 0.145
+    },
+    "still": 0.127,
+    "slow_drift_median": 1.99
+   },
+   "sound": {
+    "lufs": -9.2,
+    "lra": 2.6,
+    "true_peak": 2.2
+   },
+   "id": "LpAJTURalIM",
+   "kind": "full",
+   "year": 2019,
+   "title": "Bf-109 and B-17 (2D cartoon)",
+   "theatre": "air",
+   "pace": "jets",
+   "current": false
+  },
+  {
+   "fps": 25.0,
+   "width": 1920,
+   "height": 1080,
+   "duration": 50.9,
+   "edit": {
+    "shots": 22,
+    "asl": 2.3127272727272725,
+    "median": 1.44,
+    "p10": 0.88,
+    "p90": 3.56,
+    "longest": 12.28,
+    "cuts_per_min": 24.764150943396224,
+    "mix": {
+     "under_1": 0.18181818181818182,
+     "s1_2": 0.5454545454545454,
+     "s2_4": 0.18181818181818182,
+     "s4_8": 0.045454545454545456,
+     "over_8": 0.045454545454545456
+    },
+    "long_takes": 1,
+    "long_every_s": 50.88,
+    "long_runtime_share": 0.24135220125786164
+   },
+   "by_minute": [],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.0,
+     "p05": 0.0,
+     "p25": 3.0,
+     "p50": 15.7,
+     "p75": 36.8,
+     "p95": 76.5,
+     "p99": 90.1
+    },
+    "sat_mean": 0.304,
+    "hue_share": {
+     "red": 0.249,
+     "orange": 0.349,
+     "yellow": 0.005,
+     "lime": 0.001,
+     "green": 0.001,
+     "spring": 0.001,
+     "cyan": 0.243,
+     "azure": 0.143,
+     "blue": 0.001,
+     "violet": 0.0,
+     "magenta": 0.0,
+     "rose": 0.007
+    },
+    "tint_shadows_Lab": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "tint_mids_Lab": [
+     16.1,
+     -0.1,
+     -2.0
+    ],
+    "tint_highlights_Lab": [
+     79.1,
+     -1.5,
+     4.5
+    ]
+   },
+   "hue_families": [
+    [
+     "warm (red-orange-yellow)",
+     0.61
+    ],
+    [
+     "cool (cyan-azure-blue)",
+     0.387
+    ],
+    [
+     "green",
+     0.003
+    ],
+    [
+     "violet-magenta",
+     0.0
+    ]
+   ],
+   "sound": {
+    "lufs": -11.1,
+    "lra": 2.1,
+    "true_peak": 0.5
+   },
+   "id": "On-fsDR0YFk",
+   "kind": "trailers",
+   "year": 2026,
+   "title": "Wake Island trailer",
+   "theatre": "island",
+   "pace": "trailer",
+   "current": true
+  },
+  {
+   "fps": 25.0,
+   "width": 1920,
+   "height": 1080,
+   "duration": 53.0,
+   "edit": {
+    "shots": 36,
+    "asl": 1.4722222222222223,
+    "median": 1.0,
+    "p10": 0.72,
+    "p90": 3.28,
+    "longest": 4.52,
+    "cuts_per_min": 39.62264150943396,
+    "mix": {
+     "under_1": 0.5,
+     "s1_2": 0.3055555555555556,
+     "s2_4": 0.16666666666666666,
+     "s4_8": 0.027777777777777776,
+     "over_8": 0.0
+    },
+    "long_takes": 0,
+    "long_every_s": null,
+    "long_runtime_share": 0.0
+   },
+   "by_minute": [],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.0,
+     "p05": 0.1,
+     "p25": 17.0,
+     "p50": 34.3,
+     "p75": 60.1,
+     "p95": 84.7,
+     "p99": 94.1
+    },
+    "sat_mean": 0.229,
+    "hue_share": {
+     "red": 0.282,
+     "orange": 0.233,
+     "yellow": 0.004,
+     "lime": 0.004,
+     "green": 0.001,
+     "spring": 0.002,
+     "cyan": 0.225,
+     "azure": 0.218,
+     "blue": 0.004,
+     "violet": 0.001,
+     "magenta": 0.002,
+     "rose": 0.024
+    },
+    "tint_shadows_Lab": [
+     1.2,
+     0.1,
+     -1.2
+    ],
+    "tint_mids_Lab": [
+     37.2,
+     1.3,
+     -0.8
+    ],
+    "tint_highlights_Lab": [
+     86.8,
+     0.4,
+     1.0
+    ]
+   },
+   "hue_families": [
+    [
+     "warm (red-orange-yellow)",
+     0.543
+    ],
+    [
+     "cool (cyan-azure-blue)",
+     0.447
+    ],
+    [
+     "green",
+     0.007
+    ],
+    [
+     "violet-magenta",
+     0.003
+    ]
+   ],
+   "sound": {
+    "lufs": -11.3,
+    "lra": 1.9,
+    "true_peak": -0.2
+   },
+   "id": "ZG1_l3B89pA",
+   "kind": "trailers",
+   "year": 2026,
+   "title": "Tokyo raid trailer",
+   "theatre": "carrier",
+   "pace": "trailer",
+   "current": true
+  },
+  {
+   "fps": 25.0,
+   "width": 1920,
+   "height": 1080,
+   "duration": 39.1,
+   "edit": {
+    "shots": 31,
+    "asl": 1.2619354838709678,
+    "median": 1.0,
+    "p10": 0.88,
+    "p90": 2.12,
+    "longest": 3.0,
+    "cuts_per_min": 46.01226993865031,
+    "mix": {
+     "under_1": 0.45161290322580644,
+     "s1_2": 0.3870967741935484,
+     "s2_4": 0.16129032258064516,
+     "s4_8": 0.0,
+     "over_8": 0.0
+    },
+    "long_takes": 0,
+    "long_every_s": null,
+    "long_runtime_share": 0.0
+   },
+   "by_minute": [],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.0,
+     "p05": 0.4,
+     "p25": 14.4,
+     "p50": 24.1,
+     "p75": 37.4,
+     "p95": 58.8,
+     "p99": 76.5
+    },
+    "sat_mean": 0.264,
+    "hue_share": {
+     "red": 0.23,
+     "orange": 0.297,
+     "yellow": 0.011,
+     "lime": 0.002,
+     "green": 0.001,
+     "spring": 0.001,
+     "cyan": 0.364,
+     "azure": 0.084,
+     "blue": 0.0,
+     "violet": 0.0,
+     "magenta": 0.0,
+     "rose": 0.01
+    },
+    "tint_shadows_Lab": [
+     0.8,
+     -0.0,
+     -0.2
+    ],
+    "tint_mids_Lab": [
+     26.6,
+     0.2,
+     2.6
+    ],
+    "tint_highlights_Lab": [
+     63.9,
+     0.1,
+     0.9
+    ]
+   },
+   "hue_families": [
+    [
+     "warm (red-orange-yellow)",
+     0.548
+    ],
+    [
+     "cool (cyan-azure-blue)",
+     0.448
+    ],
+    [
+     "green",
+     0.004
+    ],
+    [
+     "violet-magenta",
+     0.0
+    ]
+   ],
+   "sound": {
+    "lufs": -10.3,
+    "lra": 3.5,
+    "true_peak": 0.3
+   },
+   "id": "_IbKsk5mhwk",
+   "kind": "trailers",
+   "year": 2026,
+   "title": "Harriers trailer",
+   "theatre": "air",
+   "pace": "trailer",
+   "current": true
+  },
+  {
+   "fps": 30.0,
+   "width": 1920,
+   "height": 1080,
+   "duration": 40.1,
+   "edit": {
+    "shots": 29,
+    "asl": 1.3816091954022987,
+    "median": 1.1333333333333333,
+    "p10": 0.5,
+    "p90": 2.6,
+    "longest": 4.3,
+    "cuts_per_min": 41.930116472545755,
+    "mix": {
+     "under_1": 0.3448275862068966,
+     "s1_2": 0.4482758620689655,
+     "s2_4": 0.1724137931034483,
+     "s4_8": 0.034482758620689655,
+     "over_8": 0.0
+    },
+    "long_takes": 0,
+    "long_every_s": null,
+    "long_runtime_share": 0.0
+   },
+   "by_minute": [],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.0,
+     "p05": 4.3,
+     "p25": 16.6,
+     "p50": 32.2,
+     "p75": 53.7,
+     "p95": 79.6,
+     "p99": 91.4
+    },
+    "sat_mean": 0.365,
+    "hue_share": {
+     "red": 0.395,
+     "orange": 0.46,
+     "yellow": 0.05,
+     "lime": 0.003,
+     "green": 0.001,
+     "spring": 0.001,
+     "cyan": 0.017,
+     "azure": 0.072,
+     "blue": 0.0,
+     "violet": 0.0,
+     "magenta": 0.0,
+     "rose": 0.001
+    },
+    "tint_shadows_Lab": [
+     3.3,
+     0.7,
+     2.1
+    ],
+    "tint_mids_Lab": [
+     36.0,
+     3.8,
+     18.0
+    ],
+    "tint_highlights_Lab": [
+     82.2,
+     1.4,
+     7.0
+    ]
+   },
+   "hue_families": [
+    [
+     "warm (red-orange-yellow)",
+     0.906
+    ],
+    [
+     "cool (cyan-azure-blue)",
+     0.089
+    ],
+    [
+     "green",
+     0.005
+    ],
+    [
+     "violet-magenta",
+     0.0
+    ]
+   ],
+   "sound": {
+    "lufs": -11.3,
+    "lra": 2.5,
+    "true_peak": 0.7
+   },
+   "id": "aCPqqdjRLyk",
+   "kind": "trailers",
+   "year": 2026,
+   "title": "Ha-Go and Stuarts trailer (30 fps)",
+   "theatre": "land",
+   "pace": "trailer",
+   "current": true
+  },
+  {
+   "fps": 25.0,
+   "width": 1920,
+   "height": 1080,
+   "duration": 55.4,
+   "edit": {
+    "shots": 34,
+    "asl": 1.628235294117647,
+    "median": 1.6600000000000001,
+    "p10": 0.72,
+    "p90": 2.64,
+    "longest": 3.6,
+    "cuts_per_min": 35.76589595375722,
+    "mix": {
+     "under_1": 0.20588235294117646,
+     "s1_2": 0.5588235294117647,
+     "s2_4": 0.23529411764705882,
+     "s4_8": 0.0,
+     "over_8": 0.0
+    },
+    "long_takes": 0,
+    "long_every_s": null,
+    "long_runtime_share": 0.0
+   },
+   "by_minute": [],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.0,
+     "p05": 1.9,
+     "p25": 13.7,
+     "p50": 30.7,
+     "p75": 51.1,
+     "p95": 84.3,
+     "p99": 92.3
+    },
+    "sat_mean": 0.328,
+    "hue_share": {
+     "red": 0.128,
+     "orange": 0.632,
+     "yellow": 0.127,
+     "lime": 0.012,
+     "green": 0.002,
+     "spring": 0.001,
+     "cyan": 0.04,
+     "azure": 0.058,
+     "blue": 0.0,
+     "violet": 0.0,
+     "magenta": 0.0,
+     "rose": 0.0
+    },
+    "tint_shadows_Lab": [
+     1.2,
+     -0.5,
+     -0.4
+    ],
+    "tint_mids_Lab": [
+     32.5,
+     -1.3,
+     12.3
+    ],
+    "tint_highlights_Lab": [
+     86.5,
+     0.1,
+     5.6
+    ]
+   },
+   "hue_families": [
+    [
+     "warm (red-orange-yellow)",
+     0.887
+    ],
+    [
+     "cool (cyan-azure-blue)",
+     0.098
+    ],
+    [
+     "green",
+     0.015
+    ],
+    [
+     "violet-magenta",
+     0.0
+    ]
+   ],
+   "sound": {
+    "lufs": -12.5,
+    "lra": 3.0,
+    "true_peak": -0.2
+   },
+   "id": "edbfdhLc50I",
+   "kind": "trailers",
+   "year": 2026,
+   "title": "Tigers trailer",
+   "theatre": "land",
+   "pace": "trailer",
+   "current": true
+  },
+  {
+   "fps": 25.0,
+   "width": 720,
+   "height": 1280,
+   "duration": 59.2,
+   "edit": {
+    "shots": 18,
+    "asl": 3.2866666666666666,
+    "median": 2.06,
+    "p10": 1.36,
+    "p90": 8.72,
+    "longest": 17.88,
+    "cuts_per_min": 17.24137931034483,
+    "mix": {
+     "under_1": 0.0,
+     "s1_2": 0.4444444444444444,
+     "s2_4": 0.4444444444444444,
+     "s4_8": 0.0,
+     "over_8": 0.1111111111111111
+    },
+    "long_takes": 2,
+    "long_every_s": 29.58,
+    "long_runtime_share": 0.44962812711291417
+   },
+   "by_minute": [],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.0,
+     "p05": 2.0,
+     "p25": 14.5,
+     "p50": 31.8,
+     "p75": 70.8,
+     "p95": 85.2,
+     "p99": 88.2
+    },
+    "sat_mean": 0.368,
+    "hue_share": {
+     "red": 0.366,
+     "orange": 0.238,
+     "yellow": 0.008,
+     "lime": 0.001,
+     "green": 0.001,
+     "spring": 0.005,
+     "cyan": 0.118,
+     "azure": 0.243,
+     "blue": 0.003,
+     "violet": 0.001,
+     "magenta": 0.002,
+     "rose": 0.015
+    },
+    "tint_shadows_Lab": [
+     1.6,
+     1.3,
+     0.6
+    ],
+    "tint_mids_Lab": [
+     36.9,
+     5.3,
+     2.8
+    ],
+    "tint_highlights_Lab": [
+     86.9,
+     -0.7,
+     0.7
+    ]
+   },
+   "hue_families": [
+    [
+     "warm (red-orange-yellow)",
+     0.627
+    ],
+    [
+     "cool (cyan-azure-blue)",
+     0.364
+    ],
+    [
+     "green",
+     0.007
+    ],
+    [
+     "violet-magenta",
+     0.003
+    ]
+   ],
+   "sound": {
+    "lufs": -11.7,
+    "lra": 1.8,
+    "true_peak": -0.8
+   },
+   "id": "VbdQXgapio8",
+   "kind": "shorts",
+   "year": 2022,
+   "title": "Short: gunner without a parachute",
+   "theatre": "air",
+   "pace": "short",
+   "current": false
+  },
+  {
+   "fps": 25.0,
+   "width": 720,
+   "height": 1280,
+   "duration": 59.2,
+   "edit": {
+    "shots": 27,
+    "asl": 2.194074074074074,
+    "median": 1.96,
+    "p10": 0.72,
+    "p90": 4.2,
+    "longest": 4.44,
+    "cuts_per_min": 26.333558406482105,
+    "mix": {
+     "under_1": 0.14814814814814814,
+     "s1_2": 0.37037037037037035,
+     "s2_4": 0.3333333333333333,
+     "s4_8": 0.14814814814814814,
+     "over_8": 0.0
+    },
+    "long_takes": 0,
+    "long_every_s": null,
+    "long_runtime_share": 0.0
+   },
+   "by_minute": [],
+   "palette": {
+    "luma_pct": {
+     "p01": 3.4,
+     "p05": 6.2,
+     "p25": 15.4,
+     "p50": 29.8,
+     "p75": 50.6,
+     "p95": 81.4,
+     "p99": 95.2
+    },
+    "sat_mean": 0.359,
+    "hue_share": {
+     "red": 0.456,
+     "orange": 0.249,
+     "yellow": 0.004,
+     "lime": 0.0,
+     "green": 0.0,
+     "spring": 0.019,
+     "cyan": 0.105,
+     "azure": 0.146,
+     "blue": 0.003,
+     "violet": 0.0,
+     "magenta": 0.001,
+     "rose": 0.016
+    },
+    "tint_shadows_Lab": [
+     4.8,
+     1.3,
+     -1.7
+    ],
+    "tint_mids_Lab": [
+     33.0,
+     6.4,
+     3.7
+    ],
+    "tint_highlights_Lab": [
+     85.4,
+     2.4,
+     23.8
+    ]
+   },
+   "hue_families": [
+    [
+     "warm (red-orange-yellow)",
+     0.725
+    ],
+    [
+     "cool (cyan-azure-blue)",
+     0.254
+    ],
+    [
+     "green",
+     0.019
+    ],
+    [
+     "violet-magenta",
+     0.001
+    ]
+   ],
+   "sound": {
+    "lufs": -9.5,
+    "lra": 2.0,
+    "true_peak": -0.2
+   },
+   "id": "j4PBSo0goNI",
+   "kind": "shorts",
+   "year": 2023,
+   "title": "Short: HMS Glowworm",
+   "theatre": "sea",
+   "pace": "short",
+   "current": false
+  },
+  {
+   "fps": 25.0,
+   "width": 720,
+   "height": 1280,
+   "duration": 46.6,
+   "edit": {
+    "shots": 10,
+    "asl": 4.656000000000001,
+    "median": 3.48,
+    "p10": 0.32,
+    "p90": 14.92,
+    "longest": 14.92,
+    "cuts_per_min": 11.597938144329897,
+    "mix": {
+     "under_1": 0.2,
+     "s1_2": 0.1,
+     "s2_4": 0.3,
+     "s4_8": 0.2,
+     "over_8": 0.2
+    },
+    "long_takes": 2,
+    "long_every_s": 23.28,
+    "long_runtime_share": 0.5601374570446734
+   },
+   "by_minute": [],
+   "palette": {
+    "luma_pct": {
+     "p01": 0.0,
+     "p05": 5.5,
+     "p25": 27.8,
+     "p50": 46.1,
+     "p75": 68.2,
+     "p95": 96.0,
+     "p99": 99.5
+    },
+    "sat_mean": 0.293,
+    "hue_share": {
+     "red": 0.125,
+     "orange": 0.492,
+     "yellow": 0.024,
+     "lime": 0.001,
+     "green": 0.0,
+     "spring": 0.006,
+     "cyan": 0.284,
+     "azure": 0.065,
+     "blue": 0.0,
+     "violet": 0.0,
+     "magenta": 0.0,
+     "rose": 0.001
+    },
+    "tint_shadows_Lab": [
+     5.2,
+     0.5,
+     -0.8
+    ],
+    "tint_mids_Lab": [
+     48.9,
+     0.8,
+     10.6
+    ],
+    "tint_highlights_Lab": [
+     96.0,
+     -10.8,
+     -1.6
+    ]
+   },
+   "hue_families": [
+    [
+     "warm (red-orange-yellow)",
+     0.642
+    ],
+    [
+     "cool (cyan-azure-blue)",
+     0.349
+    ],
+    [
+     "green",
+     0.007
+    ],
+    [
+     "violet-magenta",
+     0.0
+    ]
+   ],
+   "sound": {
+    "lufs": -14.5,
+    "lra": 2.0,
+    "true_peak": -0.8
+   },
+   "id": "wOqnALBP1YI",
+   "kind": "shorts",
+   "year": 2023,
+   "title": "Short: the 200 mm tankette",
+   "theatre": "land",
+   "pace": "short",
+   "current": false
+  }
+ ]
+}

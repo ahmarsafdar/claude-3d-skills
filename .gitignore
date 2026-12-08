@@ -1,9 +1,10 @@
-# This folder holds every skill on this Mac; the repo keeps only these two.
+# This folder holds every skill on this Mac; the repo keeps only these three.
 /*
 !/.gitignore
 !/README.md
 !/LICENSE
 !/zack-d/
+!/yarnhub/
 !/cinematic-3d-animation/
 
 __pycache__/

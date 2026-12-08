@@ -1,0 +1,14 @@
+schema_version: "1.1"
+name: denmark-strait-plan-and-build
+expected_outcome: |
+  A DenmarkStraitFilm project made with the skill's new_project.py (kind sequence, theatre sea, Blender route),
+  plan/words.json from denmark_strait_vo.wav made with transcribe.py (with --script, and --cpu because a film is
+  rendering), plan/sources.md with the script's claims and their sources or an honest "not yet verified", a shot
+  plan drafted with plan_shots.py and then filled in by hand (no TODO left; a cold open that is not a map; a date
+  slug; name cards for Holland and Lindemann; Bismarck's fire event on Hood followed by the strike), a stand-in
+  scene script with both ships at their real sizes on a sea, scenes/film.blend built by build.py with one camera a
+  shot, the checks run with --no-renders only, no render or GPU job started, audio/BGM_PROMPT.md written, and a
+  final answer that shows the shot table, carries the Suno boxes, and tells the user that the script calls Hood a
+  battleship when she was a battlecruiser, without changing the recorded narration behind their back.
+context:
+  scaffold_script: place-files.sh
