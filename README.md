@@ -99,6 +99,7 @@ Blender before it renders anything.
 | `scripts/*.py` | Project setup, transcription, shot planning, building, checks, x-ray mixing, finishing, style check |
 | `scripts/measure/` | The tools that measured the channel, for measuring a new reference Short |
 | `scripts/tests/` | Unit and Blender tests, with the measured curves and style bands they check against |
+| `assets/example_plan.json` | A filled-in shot plan, showing the plan format |
 | `evals/` | One end-to-end test case: a magnets explainer, with its script and a synthetic voice-over |
 
 The measured numbers are stored in `scripts/zdstyle/config.py` and `scripts/tests/data/style_bands.json`.
