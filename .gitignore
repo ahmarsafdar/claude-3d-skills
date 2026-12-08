@@ -1,3 +1,11 @@
+# This folder holds every skill on this Mac; the repo keeps only these two.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/zack-d/
+!/cinematic-3d-animation/
+
 __pycache__/
 *.pyc
 .DS_Store
