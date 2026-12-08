@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: magnets-explainer-plan-and-build
+expected_outcome: |
+  A MagnetsShort project made with the skill's new_project.py (family explainer), plan/words.json from
+  magnets_vo.wav made with transcribe.py (with --script, and --cpu because a film is rendering), a shot plan
+  drafted with plan_shots.py and then filled in by hand (every shot has a target, a distance and a lens; the
+  first shot is a crash-in; the magnets meeting gets an x-ray or highlight effect), plan/captions.json with
+  1-4 word phrases in sentence case without punctuation, a scene .blend with stand-in stomach, intestine loops
+  and two magnets built by build.py (one camera bound to a timeline marker per shot, frame range matching the
+  narration), no render, glitch hunt or other GPU job started, and the shot list shown in the final answer.
+context:
+  scaffold_script: place-files.sh

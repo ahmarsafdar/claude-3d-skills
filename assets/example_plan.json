@@ -1,0 +1,16 @@
+{
+  "look": {"era": "2026", "lights_target": [0, 0, 1.6], "floor_z": 0.0},
+  "start": 1,
+  "shots": [
+    {"name": "S01", "frames": 60, "target": [0, 0, 1.6], "dist": 1.2, "el": 4, "lens": 24, "fstop": 2.8,
+     "transition_in": "start", "beats": [["crash_in"], ["drift", 20]]},
+    {"name": "S02", "frames": 66, "target": [6, 0, 1.2], "dist": 1.6, "az": 25, "el": 10, "lens": 28,
+     "transition_in": "whip", "whip_kind": "push", "move": "pull",
+     "fx": [["arrow", [5.8, -0.2, 1.0], [6.2, -0.2, 1.0], 24]]},
+    {"name": "S03", "frames": 75, "target": [12, 0, 1.0], "dist": 0.5, "lens": 50, "fstop": 2.0,
+     "transition_in": "whip", "whip_kind": "pan",
+     "beats": [["push", 1.6, 30, "inout_cubic"], ["hold", 4]], "fx": [["pulse", "Part", 20]]},
+    {"name": "S04", "frames": 45, "target": [18, 0, 1.6], "dist": 2.5, "el": 35, "lens": 20,
+     "transition_in": "cut", "move": "tilt"}
+  ]
+}
