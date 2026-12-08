@@ -13,7 +13,7 @@ Three [Claude Code](https://claude.com/claude-code) skills for making 3D films i
 Clone the repository, then link the skills into your Claude Code skills folder:
 
 ```bash
-git clone https://github.com/ahmarsafdar/zack-d ~/claude-3d-skills
+git clone https://github.com/ahmarsafdar/claude-3d-skills ~/claude-3d-skills
 ```
 
 ```bash
